@@ -1,0 +1,75 @@
+{% extends 'admin/base.html' %}
+{% load static %}
+
+{% block title %}{{ form_title }} — EventPro{% endblock %}
+{% block page_title %}{{ form_title }}{% endblock %}
+{% block extra_css %}<link rel="stylesheet" href="{% static 'css/forms.css' %}">{% endblock %}
+
+{% block content %}
+<div class="page-header">
+  <div>
+    <h1 class="page-heading">{{ form_title }}</h1>
+    <p class="page-sub">{{ form_subtitle }}</p>
+  </div>
+  <a href="{{ back_url }}" class="btn btn-outline">
+    <i class="fa-solid fa-arrow-left"></i> Back
+  </a>
+</div>
+
+<div class="form-card">
+  <form method="post" enctype="multipart/form-data" novalidate>
+    {% csrf_token %}
+
+    {% for fieldset_name, field_list in fieldsets.items %}
+    <div class="fieldset">
+      <h3 class="fieldset-title">{{ fieldset_name }}</h3>
+      <div class="form-grid">
+        {% for field_name in field_list %}
+          {% with field=form|get_field:field_name %}
+          <div class="form-group {% if field.field.required %}required{% endif %} {% if field.errors %}has-error{% endif %}">
+            <label for="{{ field.id_for_label }}">{{ field.label }}</label>
+            {{ field }}
+            {% if field.help_text %}
+              <span class="help-text">{{ field.help_text }}</span>
+            {% endif %}
+            {% for error in field.errors %}
+              <span class="field-error">{{ error }}</span>
+            {% endfor %}
+          </div>
+          {% endwith %}
+        {% endfor %}
+      </div>
+    </div>
+    {% endfor %}
+
+    <!-- Fallback: render all form fields if no fieldsets defined -->
+    {% if not fieldsets %}
+    <div class="fieldset">
+      <div class="form-grid">
+        {% for field in form %}
+        <div class="form-group {% if field.field.required %}required{% endif %} {% if field.errors %}has-error{% endif %}">
+          <label for="{{ field.id_for_label }}">{{ field.label }}</label>
+          {{ field }}
+          {% if field.help_text %}
+            <span class="help-text">{{ field.help_text }}</span>
+          {% endif %}
+          {% for error in field.errors %}
+            <span class="field-error">{{ error }}</span>
+          {% endfor %}
+        </div>
+        {% endfor %}
+      </div>
+    </div>
+    {% endif %}
+
+    <div class="form-actions">
+      <a href="{{ back_url }}" class="btn btn-ghost">Cancel</a>
+      <button type="submit" class="btn btn-primary">
+        <i class="fa-solid fa-floppy-disk"></i> {{ submit_label|default:"Save" }}
+      </button>
+    </div>
+  </form>
+</div>
+{% endblock %}
+
+{% block extra_js %}<script src="{% static 'js/forms.js' %}"></script>{% endblock %}

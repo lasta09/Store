@@ -1,0 +1,160 @@
+{% load static %}
+<html lang="en">
+
+<!-- ============================================================
+     HEAD — metadata, fonts, and styles
+     ============================================================ -->
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Luminary — Modern Home Goods</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="{% static 'css/shop.css' %}" />
+  <!-- ============================================================
+       BLOCK CSS
+       Every block is labelled with its section name.
+       ============================================================ -->
+
+</head>
+
+
+<!-- ============================================================
+     BODY
+     ============================================================ -->
+<body>
+
+
+  <!-- ══════════════════════════════════════════════════════════
+       BLOCK 1: ANNOUNCEMENT BAR
+       Thin top bar for promotions or shipping info.
+       ══════════════════════════════════════════════════════════ -->
+  <div class="announcement" id="announcement">
+    🚚 &nbsp; Free shipping on all orders over $75 — Use code <strong>LUMINARY10</strong> for 10% off your first order
+    <button class="announcement__close" id="announcementClose" aria-label="Close announcement">✕</button>
+  </div>
+  <!-- END ANNOUNCEMENT BAR -->
+
+
+  <!-- ══════════════════════════════════════════════════════════
+       BLOCK 2: HEADER
+       Logo, search bar, icons, and category sub-nav.
+       ══════════════════════════════════════════════════════════ -->
+  <header class="header" id="header">
+    <div class="container">
+      <div class="header__inner">
+
+        <!-- Logo -->
+        <a href="#" class="header__logo">Luminary</a>
+
+        <!-- Search bar -->
+        <div class="header__search">
+          <span class="header__search-icon">🔍</span>
+          <input type="search" placeholder="Search for products, brands…" aria-label="Search" />
+        </div>
+
+        <!-- Icon buttons: wishlist, account, cart -->
+        <div class="header__icons">
+          <button class="icon-btn" aria-label="Wishlist" title="Wishlist">♡</button>
+          <button class="icon-btn" aria-label="Account" title="My account">👤</button>
+          <!-- Cart button — JS opens the cart drawer -->
+          <button class="icon-btn" id="cartToggle" aria-label="Shopping cart">
+            🛒
+            <span class="icon-btn__badge" id="cartBadge">0</span>
+          </button>
+          <!-- Mobile hamburger (visible on small screens) -->
+          <button class="nav__toggle" id="navToggle" aria-label="Open menu">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+
+      </div>
+
+      <!-- Sub-navigation: category links -->
+      <nav class="subnav" aria-label="Category navigation">
+        <ul class="subnav__list">
+          <li><a class="subnav__link active" href="#products">All Products</a></li>
+          <li><a class="subnav__link" href="#categories">Living Room</a></li>
+          <li><a class="subnav__link" href="#categories">Bedroom</a></li>
+          <li><a class="subnav__link" href="#categories">Kitchen</a></li>
+          <li><a class="subnav__link" href="#categories">Lighting</a></li>
+          <li><a class="subnav__link" href="#banner">Sale 🔥</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <!-- END HEADER -->
+        {% block content %}
+
+        {% endblock %}
+<footer class="footer">
+    <div class="container">
+
+      <div class="footer__top">
+
+        <div>
+          <div class="footer__logo">Luminary</div>
+          <p class="footer__about">
+            Modern home goods designed for how people actually live — sustainably made,
+            carefully crafted, honestly priced.
+          </p>
+          <div class="footer__socials">
+            <a class="footer__social-link" href="#" aria-label="Instagram">ig</a>
+            <a class="footer__social-link" href="#" aria-label="Pinterest">pt</a>
+            <a class="footer__social-link" href="#" aria-label="Facebook">fb</a>
+            <a class="footer__social-link" href="#" aria-label="TikTok">tk</a>
+          </div>
+        </div>
+
+        <div>
+          <div class="footer__col-title">Shop</div>
+          <ul class="footer__links">
+            <li><a href="#products">New Arrivals</a></li>
+            <li><a href="#categories">Living Room</a></li>
+            <li><a href="#categories">Bedroom</a></li>
+            <li><a href="#categories">Kitchen</a></li>
+            <li><a href="#banner">Sale</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer__col-title">Help</div>
+          <ul class="footer__links">
+            <li><a href="#">Shipping Info</a></li>
+            <li><a href="#">Returns & Exchanges</a></li>
+            <li><a href="#">Track Your Order</a></li>
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer__col-title">Company</div>
+          <ul class="footer__links">
+            <li><a href="#">Our Story</a></li>
+            <li><a href="#">Sustainability</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Press</a></li>
+            <li><a href="#">Affiliates</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="footer__bottom">
+        <p class="footer__copy">© 2025 Luminary Home Goods. All rights reserved.</p>
+        <div class="footer__payments">
+          <span class="payment-chip">VISA</span>
+          <span class="payment-chip">MC</span>
+          <span class="payment-chip">AMEX</span>
+          <span class="payment-chip">PayPal</span>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+  <!-- END FOOTER -->
+<script src="{% static 'js/shop.js' %}"></script>

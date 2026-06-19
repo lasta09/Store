@@ -1,0 +1,536 @@
+{% extends 'hotelbase.html' %}
+
+{% load static %}
+
+{% block content %}
+
+{% include 'herohotel.html' %}
+
+{% include 'feature.html' %}
+
+{% include 'cta.html' %}
+
+{% include 'booking.html' %}
+
+{% include 'about.html' %}
+
+
+  <!-- ══════════════════════════════════════════════════════════
+       BLOCK 6: ROOMS SECTION
+       Three room types displayed as bookable cards.
+       ══════════════════════════════════════════════════════════ -->
+  <section class="rooms section-pad" id="rooms">
+    <div class="container">
+
+      <div class="rooms__header">
+        <div>
+          <p class="eyebrow">Accommodation</p>
+          <h2 class="display-title" style="margin-bottom:0;">Rooms &amp; Suites</h2>
+        </div>
+        <a href="#booking" class="btn btn--outline-dark btn--sm">Check Availability</a>
+      </div>
+
+      <div class="rooms__grid">
+
+        <!-- Room 1 -->
+        <div class="room-card">
+          <div class="room-card__img-wrap">
+            <span class="room-card__tag">Best Seller</span>
+            <img
+              src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=700&auto=format&fit=crop"
+              alt="Deluxe Lake View room"
+              loading="lazy"
+            />
+          </div>
+          <div class="room-card__body">
+            <div class="room-card__name">Deluxe Lake View</div>
+            <p class="room-card__desc">
+              45 m² of calm. King bed, private balcony over the lake, and a soaking tub
+              positioned to catch the sunset.
+            </p>
+            <div class="room-card__amenities">
+              <span class="amenity"><span class="amenity__icon">🛏️</span> King Bed</span>
+              <span class="amenity"><span class="amenity__icon">🛁</span> Soaking Tub</span>
+              <span class="amenity"><span class="amenity__icon">📶</span> High-Speed WiFi</span>
+              <span class="amenity"><span class="amenity__icon">🌅</span> Lake Balcony</span>
+            </div>
+            <div class="room-card__footer">
+              <div>
+                <div class="room-card__price-label">From</div>
+                <div class="room-card__price">$280 <span>/ night</span></div>
+              </div>
+              <a href="#booking" class="btn btn--gold btn--sm">Book Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Room 2 -->
+        <div class="room-card">
+          <div class="room-card__img-wrap">
+            <span class="room-card__tag">Signature</span>
+            <img
+              src="https://images.unsplash.com/photo-1618773928121-c32242e63f39?w=700&auto=format&fit=crop"
+              alt="Himalaya Suite"
+              loading="lazy"
+            />
+          </div>
+          <div class="room-card__body">
+            <div class="room-card__name">Himalaya Suite</div>
+            <p class="room-card__desc">
+              80 m² suite with panoramic floor-to-ceiling windows framing the entire
+              Annapurna range. Separate living room and walk-in wardrobe.
+            </p>
+            <div class="room-card__amenities">
+              <span class="amenity"><span class="amenity__icon">🛏️</span> Super King</span>
+              <span class="amenity"><span class="amenity__icon">🪟</span> Floor-to-Ceiling</span>
+              <span class="amenity"><span class="amenity__icon">🍾</span> Butler Service</span>
+              <span class="amenity"><span class="amenity__icon">🧖</span> In-Suite Spa</span>
+            </div>
+            <div class="room-card__footer">
+              <div>
+                <div class="room-card__price-label">From</div>
+                <div class="room-card__price">$520 <span>/ night</span></div>
+              </div>
+              <a href="#booking" class="btn btn--gold btn--sm">Book Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Room 3 -->
+        <div class="room-card">
+          <div class="room-card__img-wrap">
+            <span class="room-card__tag">Most Private</span>
+            <img
+              src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=700&auto=format&fit=crop"
+              alt="Private Garden Villa"
+              loading="lazy"
+            />
+          </div>
+          <div class="room-card__body">
+            <div class="room-card__name">Private Garden Villa</div>
+            <p class="room-card__desc">
+              160 m² standalone villa with a private plunge pool, walled garden, and
+              dedicated host. Ideal for honeymoons and extended retreats.
+            </p>
+            <div class="room-card__amenities">
+              <span class="amenity"><span class="amenity__icon">🏊</span> Plunge Pool</span>
+              <span class="amenity"><span class="amenity__icon">🌿</span> Walled Garden</span>
+              <span class="amenity"><span class="amenity__icon">🍳</span> Private Kitchen</span>
+              <span class="amenity"><span class="amenity__icon">🚗</span> Buggy Transfer</span>
+            </div>
+            <div class="room-card__footer">
+              <div>
+                <div class="room-card__price-label">From</div>
+                <div class="room-card__price">$980 <span>/ night</span></div>
+              </div>
+              <a href="#booking" class="btn btn--gold btn--sm">Book Now</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <!-- END ROOMS -->
+
+
+  <!-- ══════════════════════════════════════════════════════════
+       BLOCK 7: AMENITIES SECTION
+       Dark panel: icon grid on left, image on right.
+       ══════════════════════════════════════════════════════════ -->
+  <section class="amenities section-pad" id="amenities">
+    <div class="container">
+      <div class="amenities__grid">
+
+        <!-- Text + icon grid -->
+        <div class="amenities__text">
+          <p class="eyebrow">Resort Facilities</p>
+          <h2 class="display-title">Every Detail,<br><em>Considered</em></h2>
+          <div class="rule"></div>
+          <p class="body-lead">
+            From the Ayurvedic spa to the rooftop infinity pool, every facility at Aurum
+            is designed to dissolve the boundary between indulgence and wellbeing.
+          </p>
+
+          <div class="amenities__list">
+
+            <div class="amenity-item">
+              <div class="amenity-item__icon-box">♨️</div>
+              <div>
+                <div class="amenity-item__title">Himalayan Spa</div>
+                <div class="amenity-item__desc">12 treatment rooms, steam cave, cold plunge</div>
+              </div>
+            </div>
+
+            <div class="amenity-item">
+              <div class="amenity-item__icon-box">🏊</div>
+              <div>
+                <div class="amenity-item__title">Infinity Pool</div>
+                <div class="amenity-item__desc">Rooftop, heated, Annapurna panorama</div>
+              </div>
+            </div>
+
+            <div class="amenity-item">
+              <div class="amenity-item__icon-box">🍽️</div>
+              <div>
+                <div class="amenity-item__title">3 Restaurants</div>
+                <div class="amenity-item__desc">Nepalese, Japanese, and garden bistro</div>
+              </div>
+            </div>
+
+            <div class="amenity-item">
+              <div class="amenity-item__icon-box">🧘</div>
+              <div>
+                <div class="amenity-item__title">Yoga Pavilion</div>
+                <div class="amenity-item__desc">Daily classes, lakeside open platform</div>
+              </div>
+            </div>
+
+            <div class="amenity-item">
+              <div class="amenity-item__icon-box">🚵</div>
+              <div>
+                <div class="amenity-item__title">Adventure Desk</div>
+                <div class="amenity-item__desc">Trekking, paragliding, kayak tours</div>
+              </div>
+            </div>
+
+            <div class="amenity-item">
+              <div class="amenity-item__icon-box">📚</div>
+              <div>
+                <div class="amenity-item__title">Library &amp; Bar</div>
+                <div class="amenity-item__desc">3,000 volumes, curated wine cellar</div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Image with floating stat -->
+        <div class="amenities__image">
+          <img
+            src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=700&auto=format&fit=crop"
+            alt="Infinity pool overlooking mountains"
+            loading="lazy"
+          />
+          <div class="amenities__stat">
+            <div class="amenities__stat-num">98%</div>
+            <div class="amenities__stat-text">Guest Satisfaction</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <!-- END AMENITIES -->
+
+
+  <!-- ══════════════════════════════════════════════════════════
+       BLOCK 8: GALLERY SECTION
+       CSS-grid masonry layout; images open a lightbox on click.
+       ══════════════════════════════════════════════════════════ -->
+  <section class="gallery section-pad" id="gallery">
+    <div class="container">
+
+      <div class="gallery__header">
+        <p class="eyebrow">Visual Story</p>
+        <h2 class="display-title">Life at Aurum</h2>
+        <div class="rule"></div>
+      </div>
+
+      <div class="gallery__grid">
+
+        <div class="gallery__item" data-lightbox="https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=1200&auto=format&fit=crop">
+          <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=700&auto=format&fit=crop" alt="Resort exterior" loading="lazy" />
+          <div class="gallery__item-overlay"><span class="gallery__zoom">⊕</span></div>
+        </div>
+
+        <div class="gallery__item" data-lightbox="https://images.unsplash.com/photo-1445019980597-93fa8acb246c?w=1200&auto=format&fit=crop">
+          <img src="https://images.unsplash.com/photo-1445019980597-93fa8acb246c?w=400&auto=format&fit=crop" alt="Spa" loading="lazy" />
+          <div class="gallery__item-overlay"><span class="gallery__zoom">⊕</span></div>
+        </div>
+
+        <div class="gallery__item" data-lightbox="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1200&auto=format&fit=crop">
+          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=400&auto=format&fit=crop" alt="Restaurant" loading="lazy" />
+          <div class="gallery__item-overlay"><span class="gallery__zoom">⊕</span></div>
+        </div>
+
+        <div class="gallery__item" data-lightbox="https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=1200&auto=format&fit=crop">
+          <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=700&auto=format&fit=crop" alt="Pool" loading="lazy" />
+          <div class="gallery__item-overlay"><span class="gallery__zoom">⊕</span></div>
+        </div>
+
+        <div class="gallery__item" data-lightbox="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=1200&auto=format&fit=crop">
+          <img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=400&auto=format&fit=crop" alt="Deluxe Room" loading="lazy" />
+          <div class="gallery__item-overlay"><span class="gallery__zoom">⊕</span></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <!-- END GALLERY -->
+
+
+  <!-- ══════════════════════════════════════════════════════════
+       BLOCK 9: TESTIMONIALS SECTION
+       ══════════════════════════════════════════════════════════ -->
+  <section class="testimonials section-pad" id="reviews">
+    <div class="container">
+
+      <div class="testimonials__header">
+        <p class="eyebrow">Guest Voices</p>
+        <h2 class="display-title">Moments That <em>Stay With You</em></h2>
+        <div class="rule"></div>
+      </div>
+
+      <div class="testimonials__grid">
+
+        <div class="testi-card">
+          <div class="testi-card__mark">"</div>
+          <div class="testi-card__stars">★★★★★</div>
+          <p class="testi-card__quote">
+            Waking up to the Annapurna range from a soaking tub is something I
+            will not recover from easily. Aurum has permanently ruined other hotels
+            for me.
+          </p>
+          <div class="testi-card__author">
+            <img class="testi-card__avatar" src="https://i.pravatar.cc/80?img=9" alt="Sophie W." loading="lazy" />
+            <div>
+              <div class="testi-card__name">Sophie W.</div>
+              <div class="testi-card__meta">London · Himalaya Suite · 7 nights</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testi-card">
+          <div class="testi-card__mark">"</div>
+          <div class="testi-card__stars">★★★★★</div>
+          <p class="testi-card__quote">
+            The garden villa for our honeymoon was flawless. Our host remembered
+            every preference we'd mentioned and our plunge pool had rose petals
+            waiting the first evening. Pure magic.
+          </p>
+          <div class="testi-card__author">
+            <img class="testi-card__avatar" src="https://i.pravatar.cc/80?img=27" alt="Kenji & Noa" loading="lazy" />
+            <div>
+              <div class="testi-card__name">Kenji &amp; Noa M.</div>
+              <div class="testi-card__meta">Tokyo · Garden Villa · 5 nights</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testi-card">
+          <div class="testi-card__mark">"</div>
+          <div class="testi-card__stars">★★★★★</div>
+          <p class="testi-card__quote">
+            I've covered luxury travel for fifteen years. Aurum is the rare place
+            that delivers a feeling that cannot be engineered — quiet, genuine, and
+            completely singular.
+          </p>
+          <div class="testi-card__author">
+            <img class="testi-card__avatar" src="https://i.pravatar.cc/80?img=52" alt="Elena R." loading="lazy" />
+            <div>
+              <div class="testi-card__name">Elena R.</div>
+              <div class="testi-card__meta">Condé Nast Traveller · 4-night stay</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <!-- END TESTIMONIALS -->
+
+
+  <!-- ══════════════════════════════════════════════════════════
+       BLOCK 10: SPECIAL OFFERS SECTION
+       Three package cards with discounts.
+       ══════════════════════════════════════════════════════════ -->
+  <section class="offers" id="offers">
+    <div class="container">
+
+      <div class="offers__header">
+        <p class="eyebrow">Packages &amp; Deals</p>
+        <h2 class="display-title">Special Offers</h2>
+        <div class="rule"></div>
+      </div>
+
+      <div class="offers__grid">
+
+        <!-- Offer 1 -->
+        <div class="offer-card">
+          <div class="offer-card__header">
+            <div class="offer-card__title">Romantic Escape</div>
+            <span class="offer-card__discount">SAVE 15%</span>
+          </div>
+          <div class="offer-card__body">
+            <p class="offer-card__desc">
+              Three nights in the Himalaya Suite with private candlelit dinner,
+              couples massage, and sunset lake cruise.
+            </p>
+            <ul class="offer-card__perks">
+              <li class="offer-card__perk">3 nights — Himalaya Suite</li>
+              <li class="offer-card__perk">Couples massage (90 min)</li>
+              <li class="offer-card__perk">Private sunset lake cruise</li>
+              <li class="offer-card__perk">Breakfast + dinner daily</li>
+            </ul>
+          </div>
+          <div class="offer-card__footer">
+            <div>
+              <div class="offer-card__from">From</div>
+              <div class="offer-card__price">$1,320 <span>/ package</span></div>
+            </div>
+            <a href="#booking" class="btn btn--gold btn--sm">Book Package</a>
+          </div>
+        </div>
+
+        <!-- Offer 2 -->
+        <div class="offer-card">
+          <div class="offer-card__header">
+            <div class="offer-card__title">Wellness Retreat</div>
+            <span class="offer-card__discount">SAVE 20%</span>
+          </div>
+          <div class="offer-card__body">
+            <p class="offer-card__desc">
+              Five nights of deep restoration: daily yoga, Ayurvedic treatments,
+              guided meditation, and a personalised detox menu.
+            </p>
+            <ul class="offer-card__perks">
+              <li class="offer-card__perk">5 nights — Deluxe Lake View</li>
+              <li class="offer-card__perk">Daily yoga & meditation</li>
+              <li class="offer-card__perk">3 Ayurvedic treatments</li>
+              <li class="offer-card__perk">Full-board detox dining</li>
+            </ul>
+          </div>
+          <div class="offer-card__footer">
+            <div>
+              <div class="offer-card__from">From</div>
+              <div class="offer-card__price">$2,100 <span>/ package</span></div>
+            </div>
+            <a href="#booking" class="btn btn--gold btn--sm">Book Package</a>
+          </div>
+        </div>
+
+        <!-- Offer 3 -->
+        <div class="offer-card">
+          <div class="offer-card__header">
+            <div class="offer-card__title">Adventure &amp; Comfort</div>
+            <span class="offer-card__discount">SAVE 10%</span>
+          </div>
+          <div class="offer-card__body">
+            <p class="offer-card__desc">
+              Four nights paired with guided trekking, paragliding over Phewa Lake,
+              and a private mountain-biking excursion.
+            </p>
+            <ul class="offer-card__perks">
+              <li class="offer-card__perk">4 nights — Deluxe Lake View</li>
+              <li class="offer-card__perk">Guided Annapurna day trek</li>
+              <li class="offer-card__perk">Tandem paragliding flight</li>
+              <li class="offer-card__perk">Mountain-bike excursion</li>
+            </ul>
+          </div>
+          <div class="offer-card__footer">
+            <div>
+              <div class="offer-card__from">From</div>
+              <div class="offer-card__price">$1,680 <span>/ package</span></div>
+            </div>
+            <a href="#booking" class="btn btn--gold btn--sm">Book Package</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <!-- END OFFERS -->
+
+
+  <!-- ══════════════════════════════════════════════════════════
+       BLOCK 11: LOCATION SECTION
+       Static map image + contact details.
+       ══════════════════════════════════════════════════════════ -->
+  <section class="location section-pad" id="location">
+    <div class="container">
+
+      <div class="location__grid">
+
+        <!-- Left: static map -->
+        <div>
+          <p class="eyebrow">Find Us</p>
+          <h2 class="display-title">Getting to <em>Aurum</em></h2>
+          <div class="rule"></div>
+          <p class="body-lead">
+            Located 4 km from Pokhara Airport and 6 km from the city centre on
+            the quiet northeastern shore of Phewa Lake.
+          </p>
+
+          <div class="location__items">
+            <div class="location__item">
+              <div class="location__icon">📍</div>
+              <div>
+                <div class="location__item-label">Address</div>
+                <div class="location__item-value">Baidam, Lakeside North, Pokhara 33700, Nepal</div>
+              </div>
+            </div>
+            <div class="location__item">
+              <div class="location__icon">✈️</div>
+              <div>
+                <div class="location__item-label">From the Airport</div>
+                <div class="location__item-value">10 minutes by car — complimentary transfer for all guests</div>
+              </div>
+            </div>
+            <div class="location__item">
+              <div class="location__icon">📞</div>
+              <div>
+                <div class="location__item-label">Reservations</div>
+                <div class="location__item-value">+977 61 465 200 · reservations@aurum-resort.com</div>
+              </div>
+            </div>
+            <div class="location__item">
+              <div class="location__icon">🕐</div>
+              <div>
+                <div class="location__item-label">Reception</div>
+                <div class="location__item-value">Open 24 hours · Check-in 2 pm · Check-out 12 pm</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: map image -->
+        <div class="location__map">
+          <img
+            src="https://images.unsplash.com/photo-1524661135-423995f22d0b?w=800&auto=format&fit=crop"
+            alt="Aerial view of Phewa Lake, Pokhara"
+            loading="lazy"
+          />
+          <div class="location__pin">📍 Aurum Resort, Phewa Lake</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <!-- END LOCATION -->
+
+
+
+
+
+
+
+
+  <!-- ══════════════════════════════════════════════════════════
+       BLOCK 14: LIGHTBOX MODAL
+       Opens when gallery images are clicked.
+       ══════════════════════════════════════════════════════════ -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer">
+    <button class="lightbox__close" id="lightboxClose" aria-label="Close image">✕</button>
+    <img class="lightbox__img" id="lightboxImg" src="" alt="Gallery image" />
+  </div>
+  <!-- END LIGHTBOX -->
+
+
+  <!-- ============================================================
+       BLOCK JS — all interactivity, clearly labelled
+       ============================================================ -->
+
+{% endblock %}
+</body>
+</html>

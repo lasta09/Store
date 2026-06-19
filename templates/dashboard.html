@@ -1,0 +1,179 @@
+{% load static %}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>EMS Admin Dashboard</title>
+
+    <link rel="stylesheet" href="{% static 'css/dashbaord.css' %}">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <div class="logo">
+            <h2>EMS</h2>
+        </div>
+
+        <ul class="menu">
+
+            <li class="active">
+                <a href="#">
+                    <i class="fa-solid fa-gauge"></i>
+                    Dashboard
+                </a>
+            </li>
+
+            <li>
+                <a href="#">
+                    <i class="fa-solid fa-users"></i>
+                    Clients
+                </a>
+            </li>
+
+            <li>
+                <a href="#">
+                    <i class="fa-solid fa-calendar-check"></i>
+                    Event Bookings
+                </a>
+            </li>
+
+            <li>
+                <a href="#">
+                    <i class="fa-solid fa-box"></i>
+                    Packages
+                </a>
+            </li>
+
+            <li>
+                <a href="#">
+                    <i class="fa-solid fa-camera"></i>
+                    Services
+                </a>
+            </li>
+
+            <li>
+                <a href="#">
+                    <i class="fa-solid fa-user-tie"></i>
+                    Vendors
+                </a>
+            </li>
+
+            <li>
+                <a href="#">
+                    <i class="fa-solid fa-money-bill"></i>
+                    Payments
+                </a>
+            </li>
+
+            <li>
+                <a href="#">
+                    <i class="fa-solid fa-chart-line"></i>
+                    Reports
+                </a>
+            </li>
+
+            <li>
+                <a href="#">
+                    <i class="fa-solid fa-right-from-bracket"></i>
+                    Logout
+                </a>
+            </li>
+
+        </ul>
+
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <header class="topbar">
+
+            <h1>Dashboard</h1>
+
+            <div class="profile">
+                <img src="https://via.placeholder.com/40">
+                <span>Admin</span>
+            </div>
+
+        </header>
+
+        <!-- Statistics Cards -->
+
+        <section class="cards">
+
+            <div class="card">
+                <h3>Total Clients</h3>
+                <h2>250</h2>
+            </div>
+
+            <div class="card">
+                <h3>Total Bookings</h3>
+                <h2>180</h2>
+            </div>
+
+            <div class="card">
+                <h3>Revenue</h3>
+                <h2>$15,000</h2>
+            </div>
+
+            <div class="card">
+                <h3>Pending Payments</h3>
+                <h2>35</h2>
+            </div>
+
+        </section>
+
+        <!-- Upcoming Events -->
+
+        <section class="table-section">
+
+            <h2>Upcoming Events</h2>
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>Booking ID</th>
+                        <th>Client</th>
+                        <th>Event Type</th>
+                        <th>Date</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>EMS001</td>
+                        <td>John Smith</td>
+                        <td>Wedding</td>
+                        <td>2026-07-15</td>
+                        <td><span class="confirmed">Confirmed</span></td>
+                    </tr>
+
+                    <tr>
+                        <td>EMS002</td>
+                        <td>David</td>
+                        <td>Birthday</td>
+                        <td>2026-07-20</td>
+                        <td><span class="pending">Pending</span></td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="{% static 'js/dashbaord.js' %}"></script>
+
+</body>
+</html>
